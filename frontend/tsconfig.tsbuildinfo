@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/api/client.ts","./src/components/downloadcard.tsx","./src/components/progressbar.tsx","./src/components/urlinput.tsx","./src/hooks/usejobpolling.ts","./src/pages/home.tsx","./src/pages/status.tsx"],"errors":true,"version":"5.9.3"}
